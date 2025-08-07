@@ -1,0 +1,42 @@
+{
+  padding: 0px;
+  margin: 0px;
+}
+
+.centralize-vertical{
+    display:flex;
+    align-items: center;
+    justify-content: center;
+}
+
+header{
+    background-color: yellow;
+    height: 20vh;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+nav{
+    background-color: darkblue;
+    height: 10vh;
+}
+
+nav button{
+    padding: 10px;
+}
+
+nav button a{
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+main{
+    background-color: white;
+    min-height: 60vh;
+}
+
+footer{
+    background-color:blueviolet;
+    min-height: 10vh;
+    text-align: center;
+}

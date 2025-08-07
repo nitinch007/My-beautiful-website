@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HOME</title>
+    <link rel="stylesheet" type="text/css" href="CSS/styles.css">
+</head>
+
+<body>
+    <Header class="centralize-vertical">
+    <h1>My Beautiful Website</h1>
+</Header>
+
+<nav class="centralize-vertical">
+    <div>
+        <button><a href="index.html">Home</a></button>
+        <button><a href="about-us.html">About Us</a></button>
+        <button><a href="contact-us.html">Contact Us</a></button>
+    </div>
+</nav>
+
+<main class="centralize-vertical">
+    <h1 id="title-text">HOME PAGE</h1>
+    <button onclick="sayHI()">Click Me!</button>
+    <button onclick="hide()">Hide the text "Home Page"</button>
+</main>
+
+<script>
+    function sayHI(){
+        alert("Hi! Have a good day!")
+    }
+    function hide(){
+        document.getElementById('title-text').style.display = 'none';
+    }
+</script>
+
+<footer class="centralize-vertical">
+    <p>Why you do this to me <br>Created by Nitin</p>
+</footer>
+
+</body>
+</html>
